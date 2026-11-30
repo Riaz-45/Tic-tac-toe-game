@@ -4,9 +4,31 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Tic Tac Toe</title>
+    <!-- tailwind css & DaisyUI cdn -->
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- CSS add -->
+    <link rel="stylesheet" href="style.css">
+    <!-- LORA font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=Outfit:wght@100..900&display=swap" rel="stylesheet">
 </head>
-<body>
-
+<body class="lora-font font-bold text-white p-10 bg-[#52b788] text-center min-h-screen">
+    <h1 class="mb-15 text-5xl text-green-900 bg-[#95d5b2] w-fit mx-auto px-12 py-5 border-2 border-[#2d7354] rounded-2xl">Tic Tac Toe Game</h1>
+    <div class="bg-[#95d5b2] mx-auto px-8 py-8 w-fit rounded-2xl">
+        <div class="grid grid-cols-3 justify-center items-center gap-7 w-fit mx-auto">
+            <button class="btn bg-[#2d6a4f] h-40 w-40 font-bold text-white rounded-2xl border-none text-8xl">O</button>
+            <button class="btn bg-[#2d6a4f] h-40 w-40 font-bold text-white rounded-2xl border-none text-8xl">O</button>
+            <button class="btn bg-[#2d6a4f] h-40 w-40 font-bold text-white rounded-2xl border-none text-8xl">X</button>
+            <button class="btn bg-[#2d6a4f] h-40 w-40 font-bold text-white rounded-2xl border-none text-8xl">O</button>
+            <button class="btn bg-[#2d6a4f] h-40 w-40 font-bold text-white rounded-2xl border-none text-8xl">X</button>
+            <button class="btn bg-[#2d6a4f] h-40 w-40 font-bold text-white rounded-2xl border-none text-8xl">O</button>
+            <button class="btn bg-[#2d6a4f] h-40 w-40 font-bold text-white rounded-2xl border-none text-8xl">X</button>
+            <button class="btn bg-[#2d6a4f] h-40 w-40 font-bold text-white rounded-2xl border-none text-8xl">O</button>
+            <button class="btn bg-[#2d6a4f] h-40 w-40 font-bold text-white rounded-2xl border-none text-8xl">O</button>
+        </div>
+    </div>
 
     <script src="script.js"></script>
 </body>
