@@ -15,27 +15,32 @@
     <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=Outfit:wght@100..900&display=swap" rel="stylesheet">
 </head>
 <body class="lora-font font-bold text-white p-10 bg-[#52b788] text-center min-h-screen">
-    <h1 class="mb-15 text-5xl text-green-900 bg-[#95d5b2] w-fit mx-auto px-12 py-5 border-2 border-[#2d7354] rounded-2xl">Tic Tac Toe Game</h1>
+    <h1 class=" mb-8 md:mb-15 text-3xl md:text-5xl text-green-900 bg-[#95d5b2] w-fit mx-auto px-6 md:px-12 py-2 md:py-5 border-2 border-[#2d7354] rounded-2xl">Tic Tac Toe Game</h1>
+    
+    <!-- Winner & New Game Interface -->
     <div class="msg-container hidden">
-        <p id="msg" class="mb-5 text-3xl text-[#F2F098] w-fit mx-auto">Winner</p>
-        <button id="newGame-btn" class="m-10 text-4xl text-green-900 bg-[#95d5b2] w-fit mx-auto px-12 py-5 border-2 border-[#2d7354] rounded-2xl">New Game</button>
+        <p id="msg" class="mb-2 md:mb-5 text-3xl text-[#F2F098] w-fit mx-auto">Winner</p>
+        <button id="newGame-btn" class="m-10 text-2xl md:text-4xl text-green-900 bg-[#95d5b2] w-fit mx-auto px-6 md:px-12 py-2 md:py-5 border-2 border-[#2d7354] rounded-2xl">New Game</button>
     </div>
+
+    <!-- Game Body Interface -->
     <div class="bg-[#95d5b2] mx-auto px-8 py-8 w-fit rounded-2xl">
         <div class="grid grid-cols-3 justify-center items-center gap-7 w-fit mx-auto">
-            <button class="box-btn bg-[#2d6a4f] shadow-2xl h-40 w-40 font-bold text-white rounded-2xl border-none text-8xl"></button>
-            <button class="box-btn bg-[#2d6a4f] shadow-2xl h-40 w-40 font-bold text-white rounded-2xl border-none text-8xl"></button>
-            <button class="box-btn bg-[#2d6a4f] shadow-2xl h-40 w-40 font-bold text-white rounded-2xl border-none text-8xl"></button>
-            <button class="box-btn bg-[#2d6a4f] shadow-2xl h-40 w-40 font-bold text-white rounded-2xl border-none text-8xl"></button>
-            <button class="box-btn bg-[#2d6a4f] shadow-2xl h-40 w-40 font-bold text-white rounded-2xl border-none text-8xl"></button>
-            <button class="box-btn bg-[#2d6a4f] shadow-2xl h-40 w-40 font-bold text-white rounded-2xl border-none text-8xl"></button>
-            <button class="box-btn bg-[#2d6a4f] shadow-2xl h-40 w-40 font-bold text-white rounded-2xl border-none text-8xl"></button>
-            <button class="box-btn bg-[#2d6a4f] shadow-2xl h-40 w-40 font-bold text-white rounded-2xl border-none text-8xl"></button>
-            <button class="box-btn bg-[#2d6a4f] shadow-2xl h-40 w-40 font-bold text-white rounded-2xl border-none text-8xl"></button>
+            <button class="box-btn bg-[#2d6a4f] shadow-2xl h-18 w-18 sm:h-24 sm:w-24 md:h-40 md:w-40 font-bold text-white rounded-2xl border-none text-3xl sm:text-5xl md:text-8xl"></button>
+            <button class="box-btn bg-[#2d6a4f] shadow-2xl h-18 w-18 sm:h-24 sm:w-24 md:h-40 md:w-40 font-bold text-white rounded-2xl border-none text-3xl sm:text-5xl md:text-8xl"></button>
+            <button class="box-btn bg-[#2d6a4f] shadow-2xl h-18 w-18 sm:h-24 sm:w-24 md:h-40 md:w-40 font-bold text-white rounded-2xl border-none text-3xl sm:text-5xl md:text-8xl"></button>
+            <button class="box-btn bg-[#2d6a4f] shadow-2xl h-18 w-18 sm:h-24 sm:w-24 md:h-40 md:w-40 font-bold text-white rounded-2xl border-none text-3xl sm:text-5xl md:text-8xl"></button>
+            <button class="box-btn bg-[#2d6a4f] shadow-2xl h-18 w-18 sm:h-24 sm:w-24 md:h-40 md:w-40 font-bold text-white rounded-2xl border-none text-3xl sm:text-5xl md:text-8xl"></button>
+            <button class="box-btn bg-[#2d6a4f] shadow-2xl h-18 w-18 sm:h-24 sm:w-24 md:h-40 md:w-40 font-bold text-white rounded-2xl border-none text-3xl sm:text-5xl md:text-8xl"></button>
+            <button class="box-btn bg-[#2d6a4f] shadow-2xl h-18 w-18 sm:h-24 sm:w-24 md:h-40 md:w-40 font-bold text-white rounded-2xl border-none text-3xl sm:text-5xl md:text-8xl"></button>
+            <button class="box-btn bg-[#2d6a4f] shadow-2xl h-18 w-18 sm:h-24 sm:w-24 md:h-40 md:w-40 font-bold text-white rounded-2xl border-none text-3xl sm:text-5xl md:text-8xl"></button>
+            <button class="box-btn bg-[#2d6a4f] shadow-2xl h-18 w-18 sm:h-24 sm:w-24 md:h-40 md:w-40 font-bold text-white rounded-2xl border-none text-3xl sm:text-5xl md:text-8xl"></button>
         </div>
     </div>
     <!-- reset game -->
-    <button id="reset-btn" class="m-10 text-4xl text-green-900 bg-[#95d5b2] w-fit mx-auto px-12 py-5 border-2 border-[#2d7354] rounded-2xl">Reset Game</button>
+    <button id="reset-btn" class="m-10 text-2xl md:text-4xl text-green-900 bg-[#95d5b2] w-fit mx-auto px-6 md:px-12 py-2 md:py-5 border-2 border-[#2d7354] rounded-2xl">Reset Game</button>
 
+    <!-- JS integrate -->
     <script src="script.js"></script>
 </body>
 </html>

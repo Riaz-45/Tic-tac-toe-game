@@ -5,6 +5,8 @@ let msg = document.querySelector("#msg");
 let msgContainer = document.querySelector(".msg-container");
 
 let turn0 = true;
+let count = 0;
+let gameOver = false;
 
 let winPattern = [
     [0,1,2],
@@ -19,6 +21,8 @@ let winPattern = [
 
 const resetGame = () => {
     turn0 = true;
+    count = 0;
+    gameOver = false;
     enableBoxBtn();
     msgContainer.classList.add("hidden");
 }
@@ -37,8 +41,14 @@ for(let box of boxBtn){
             box.classList.remove("bg-yellow-500");
             turn0 = true;
         }
+        count++;
         box.disabled = true;
         checkWinner();
+
+        if(count === 9 && !gameOver){
+            showDrawMatch();
+            // count.disabled = true;
+        }
     });
 }
 
@@ -51,13 +61,21 @@ const enableBoxBtn = () => {
     for(let box of boxBtn){
         box.disabled = false;
         box.innerText = "";
+        box.classList.remove("bg-yellow-500");
+        box.classList.remove("bg-purple-500");
     }
 };
 
-const showWinner = (winner) => {
-    msg.innerText = `Congratulations, Winner is ${winner}`;
+const showWinner = (pos1Val) => {
+    // alert(msg.innerText = `Congratulations, Winner is ${winner}`);
+    msg.innerText = `Congratulations, Winner is ${pos1Val}`;
+    gameOver = true;
     msgContainer.classList.remove("hidden");
     disableBoxBtn();
+}
+const showDrawMatch = () =>{
+    msg.innerText = `This Match is Draw`;
+    msgContainer.classList.remove("hidden");
 }
 
 const checkWinner = () => {
